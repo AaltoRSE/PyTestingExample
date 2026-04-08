@@ -8,8 +8,11 @@ def test_add():
     assert add("space", "ship") == "spaceship"
 
 
-# def test_subtract():
-#    assert subtract(3,2) == 1
+def test_subtract():
+   assert subtract(3,2) == 1
+
+def test_multiply():
+    assert multiply(2,3) == 6
 
 
 # def test_convert_fahrenheit_to_celsius():
